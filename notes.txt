@@ -1,0 +1,7 @@
+classes : block of code 
+
+class is a keyword.
+
+object creation syntax
+
+let className = new  className()
